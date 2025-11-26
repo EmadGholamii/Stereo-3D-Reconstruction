@@ -1,0 +1,143 @@
+{
+  "dataset": "synthetic procedural demo",
+  "seed": 12,
+  "opencv": "4.10.0",
+  "numpy": "1.26.0",
+  "parameters": {
+    "lowe_ratio": 0.75,
+    "ransac_threshold_px": 1.0,
+    "ransac_confidence": 0.99,
+    "max_reprojection_error_per_view_px": 3.0,
+    "min_parallax_deg": 0.1,
+    "nfeatures": 0
+  },
+  "keypoints_left": 3707,
+  "keypoints_right": 3456,
+  "initial_matches": 3707,
+  "ratio_matches": 2423,
+  "ransac_inliers": 2224,
+  "ransac_outliers": 199,
+  "ransac_inlier_percent": 91.78704085843995,
+  "pose_inliers": 2221,
+  "validated_3d_points": 2221,
+  "median_sampson_distance_px": 0.037322528756012274,
+  "mean_reprojection_left_px": 0.04976844286421039,
+  "mean_reprojection_right_px": 0.04937267458791221,
+  "mean_reprojection_overall_px": 0.049570558726061295,
+  "median_parallax_deg": 2.9279364137268398,
+  "F": [
+    [
+      4.605144426042087e-09,
+      9.992521890288996e-06,
+      -0.006953959394362978
+    ],
+    [
+      -8.383928732312093e-06,
+      -5.73923606084694e-07,
+      -0.2261542713140227
+    ],
+    [
+      0.005922950370943361,
+      0.22728848322725148,
+      -0.9471593065033219
+    ]
+  ],
+  "E": [
+    [
+      0.0029702458695429527,
+      6.474347073639215,
+      -2.717148969349741
+    ],
+    [
+      -5.3999248216409805,
+      -0.3747318719350366,
+      -185.61602402953116
+    ],
+    [
+      2.3389032376505816,
+      185.5864883452293,
+      -0.3483047215936735
+    ]
+  ],
+  "R": [
+    [
+      0.9999811390975478,
+      0.001981046704357831,
+      0.0058135103961220735
+    ],
+    [
+      -0.001969672732981839,
+      0.9999961363561612,
+      -0.0019615458381183927
+    ],
+    [
+      -0.005817373848707442,
+      0.0019500581286834924,
+      0.9999811775402572
+    ]
+  ],
+  "t_unit": [
+    -0.999285041771594,
+    0.014562610453987128,
+    0.03489033774999855
+  ],
+  "K0": [
+    [
+      800.0,
+      0.0,
+      500.0
+    ],
+    [
+      0.0,
+      800.0,
+      360.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "K1": [
+    [
+      810.0,
+      0.0,
+      493.0
+    ],
+    [
+      0.0,
+      805.0,
+      358.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "epipoles_homogeneous": [
+    [
+      0.9996566055369256,
+      -0.02620438203711336,
+      -3.699249355567508e-05
+    ],
+    [
+      -0.9995332380405334,
+      0.030550026422034655,
+      4.402066924147352e-05
+    ]
+  ],
+  "baseline_mm": 400.2249367543,
+  "translation": [
+    -399.9387926425543,
+    5.828319847924506,
+    13.963983219329336
+  ],
+  "point_cloud_units": "mm",
+  "pose_choice": "OpenCV essential decomposition; candidate selected by positive-depth cheirality",
+  "scope": "Reprojection statistics computed on final validated points, not historical matches.",
+  "synthetic_pose_validation": {
+    "rotation_error_deg": 0.010962148559201251,
+    "translation_direction_error_deg": 0.2823702083572516
+  }
+}

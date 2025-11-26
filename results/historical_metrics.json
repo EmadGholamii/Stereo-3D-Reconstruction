@@ -1,0 +1,114 @@
+{
+  "provenance": "Recorded source notebook outputs, not independently reproduced. Originals im0.png, im1.png and calib.txt absent.",
+  "notebook": {
+    "keypoints_left": 11761,
+    "keypoints_right": 11928,
+    "initial_matches": 11761,
+    "ratio_matches": 4056,
+    "ransac_inliers": 3200,
+    "ransac_outliers": 856,
+    "ransac_inlier_percent_printed": 78.9,
+    "F": [
+      [
+        -1.21106889e-09,
+        2.69520865e-05,
+        -0.00622103338
+      ],
+      [
+        -2.70094858e-05,
+        3.74588925e-07,
+        1.43499016
+      ],
+      [
+        0.00626145844,
+        -1.43086558,
+        1.0
+      ]
+    ],
+    "raw_algebraic_epipolar_residual_samples": [
+      0.21812,
+      0.663149,
+      1.346917,
+      0.071855,
+      0.680304
+    ],
+    "K_cam0": [
+      [
+        3997.684,
+        0,
+        1176.728
+      ],
+      [
+        0,
+        3997.684,
+        1011.728
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "E": [
+      [
+        -0.01935467,
+        430.73416,
+        84.1341463
+      ],
+      [
+        -431.651486,
+        5.98648442,
+        5611.09458
+      ],
+      [
+        -84.2160895,
+        -5591.84573,
+        5.53393566
+      ]
+    ],
+    "R": [
+      [
+        0.999999996,
+        6.72086329e-06,
+        -8.35593437e-05
+      ],
+      [
+        -6.80658126e-06,
+        0.999999474,
+        -0.00102587554
+      ],
+      [
+        8.35524049e-05,
+        0.00102587611,
+        0.99999947
+      ]
+    ],
+    "t_unit": [
+      -0.9969351,
+      0.01502401,
+      -0.07677681
+    ],
+    "mean_reprojection_left_px": 4.0677,
+    "mean_reprojection_right_px": 4.078,
+    "mean_reprojection_overall_px": 4.0729,
+    "reprojection_scope": "All ratio-filtered matches; not only RANSAC or cheirality inliers."
+  },
+  "report_narrative": {
+    "keypoints_left": 4133,
+    "keypoints_right": 3813,
+    "ratio_matches": 2342,
+    "ransac_inliers": 2341,
+    "ransac_inlier_percent_printed": 99.96,
+    "focal_length_approx_px": 5299,
+    "translation_normalized_approx": [
+      -0.99999,
+      -0.0017,
+      0.0024
+    ],
+    "mean_reprojection_left_px": 4.0677,
+    "mean_reprojection_right_px": 4.078,
+    "mean_reprojection_overall_px": 4.0729,
+    "matching_figure_ratio_matches": 4056
+  },
+  "note": "Report narrative and notebook are inconsistent. No attempt to reconcile by changing recorded numbers. Original dataset scene variant and calibration unverified."
+}
